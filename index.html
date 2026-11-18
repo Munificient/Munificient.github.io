@@ -3,21 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muntasir Mahin Siam — Portfolio</title>
+<title>Muntasir Mahin Siam — Full-Stack Developer &amp; Tech-Product Analyst</title>
+<meta name="description" content="Portfolio of Muntasir Mahin Siam: CSE graduate from BRAC University. React, Web Workers, SQL, data analysis and product research.">
+<meta property="og:title" content="Muntasir Mahin Siam — Portfolio">
+<meta property="og:description" content="Bridging high-performance software engineering and data-driven business strategy.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div id="progress"></div><div class="blobs"></div>
 <header class="nav">
   <a class="logo" href="#top">MMS<span>.</span></a>
-  <nav id="menu"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <nav id="menu"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#leadership">Leadership</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <button id="theme" aria-label="Toggle theme">◐</button><button id="burger" aria-label="Menu">☰</button>
 </header>
 <main id="top">
 <section class="hero">
   <p class="mono">Hi, I'm</p>
   <h1>Muntasir Mahin Siam</h1>
-  <p class="lead">Full-Stack Developer &amp; Tech-Product Analyst — BRAC University CSE.</p>
+  <h2><span id="typed"></span><i class="caret"></i></h2>
+  <p class="lead">I bridge the gap between high-performance software engineering and data-driven business strategy. I build scalable web applications using React, and leverage AI and analytics to streamline operations.</p>
+  <p class="badge">● CSE graduate, BRAC University — available full-time</p>
+  <div class="cta">
+    <a class="btn primary" href="assets/Muntasir_Mahin_Siam_CV.pdf" download>Download Resume (PDF)</a>
+    <a class="btn" href="https://github.com/Munificient" target="_blank" rel="noopener">GitHub Profile</a>
+    <a class="btn" href="https://www.linkedin.com/in/muntasir-mahin-siam-9b2b27220/" target="_blank" rel="noopener">LinkedIn Profile</a>
+    <a class="btn" href="mailto:muntasirmahinsiam@gmail.com">Email Me</a>
+  </div>
+  <a class="scroll" href="#about">scroll ↓</a>
+</section>
+<section id="about" class="reveal">
+  <h3 class="title"><span>01.</span> About Me</h3>
+  <div class="about">
+    <div>
+      <p>I am a final-semester Computer Science student at <strong>BRAC University</strong> (all coursework completed, available full-time).</p>
+      <p>I combine strong technical engineering capabilities with analytical problem-solving. Whether I am architecting real-time web applications with off-main-thread processing, or mining 5,000+ data points to generate strategic business briefs, I focus on delivering measurable impact.</p>
+      <p>I am highly proficient in Python, JavaScript, React, SQL, and AI productivity tools (ChatGPT, Claude), and I thrive in fast-paced, collaborative environments. Fluent in English and Bengali; basic Spanish and Chinese.</p>
+    </div>
+    <ul class="stats">
+      <li><b data-count="5000" data-suf="+">0</b><span>data points synthesized</span></li>
+      <li><b data-count="7">0</b><span>featured projects</span></li>
+      <li><b data-count="20" data-suf="+">0</b><span>students mentored</span></li>
+      <li><b data-count="2">0</b><span>SQL certificates</span></li>
+    </ul>
+  </div>
+</section>
+<section id="projects"><h3 class="title"><span>02.</span> Featured Projects</h3><div id="proj"></div></section>
+<section id="experience" class="reveal"><h3 class="title"><span>03.</span> Work Experience &amp; Freelance</h3><ol class="timeline" id="exp"></ol></section>
+<section id="leadership" class="reveal"><h3 class="title"><span>04.</span> Leadership &amp; Extracurriculars</h3><div class="grid" id="lead"></div></section>
+<section id="skills" class="reveal"><h3 class="title"><span>05.</span> Technical Skills</h3><div class="grid" id="skl"></div></section>
+<section id="education" class="reveal"><h3 class="title"><span>06.</span> Education &amp; Certificates</h3><div class="grid" id="edu"></div></section>
+<section id="contact" class="reveal contact">
+  <h3 class="title"><span>07.</span> Contact</h3>
+  <p class="big">Let's build something impactful.</p>
+  <div class="cta c"><a class="btn primary" href="mailto:muntasirmahinsiam@gmail.com">muntasirmahinsiam@gmail.com</a>
+  <a class="btn" href="tel:+8801991024983">+880 1991-024983</a>
+  <a class="btn" href="https://www.linkedin.com/in/muntasir-mahin-siam-9b2b27220/" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="btn" href="https://github.com/Munificient" target="_blank" rel="noopener">GitHub</a></div>
 </section>
 </main>
+<footer>© <span id="year">2026</span> Muntasir Mahin Siam · Dhaka, Bangladesh</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
