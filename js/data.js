@@ -51,5 +51,7 @@ skills:[
 ],
 edu:[
 ['B.Sc. in Computer Science and Engineering','BRAC University, Dhaka, Bangladesh · Expected Graduation Nov 2026 (coursework done, available full-time)','Software Engineering & SDLC, Computer Networks, Object-Oriented Programming, Data Structures & Algorithms, Database Systems (MySQL & SQL), System Analysis & Design.'],
-['A\'Levels & O\'Levels (Edexcel)','Maple Leaf International School, Dhaka, Bangladesh','A\'Levels (2021): 1A*, 2A · O\'Levels (2019): 1A*, 3A, 2B']
+['A\'Levels & O\'Levels (Edexcel)','Maple Leaf International School, Dhaka, Bangladesh','A\'Levels (2021): 1A*, 2A · O\'Levels (2019): 1A*, 3A, 2B'],
+['Intermediate SQL','DataCamp · Statement of Accomplishment · Nov 21, 2026','4–6 hrs course.','assets/certificates/Intermediate_SQL.pdf'],
+['Introduction to SQL','DataCamp · Statement of Accomplishment · Nov 20, 2026','30 min–1 hr course.','assets/certificates/Introduction_to_SQL.pdf']
 ]};
