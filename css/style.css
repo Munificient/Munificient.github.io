@@ -43,7 +43,9 @@ h1{font-size:clamp(2.6rem,8vw,5.4rem);font-weight:800;line-height:1.05;letter-sp
 .bar{height:28px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#161e38;position:relative;z-index:2}
 .bar b{width:9px;height:9px;border-radius:50%;background:#ff5f57}.bar b:nth-child(2){background:#febc2e}.bar b:nth-child(3){background:#28c840}
 .bar span{margin-left:12px;font:500 .7rem 'JetBrains Mono',monospace;color:#6b7699}
-.screen,.media video{position:absolute;left:0;right:0;top:28px;bottom:0;width:100%;height:calc(100% - 28px)}
+.screen,.media video,.media img.shot{position:absolute;left:0;right:0;top:28px;bottom:0;width:100%;height:calc(100% - 28px)}
+.media img.shot{object-fit:cover;object-position:top center;display:block;z-index:1;transition:transform .4s ease}
+.media:hover img.shot{transform:scale(1.02)}
 .media video{object-fit:cover;opacity:0;transition:opacity .5s;z-index:1}.media video.ok{opacity:1}
 .term{width:100%;height:100%;display:block}
 .tick{position:absolute;top:8px;left:10px;display:flex;gap:6px}.tick b{font:500 .65rem 'JetBrains Mono',monospace;padding:2px 7px;border-radius:5px;background:#1d2747;color:#cdd5f0}

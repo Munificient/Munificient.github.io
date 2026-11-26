@@ -15,7 +15,11 @@ function mock(v){
 var P=$('#proj');
 DATA.projects.forEach(function(p,i){
  var a=E('article','proj reveal');
- a.innerHTML='<div class="media" data-v="assets/videos/'+p.vid+'.mp4"><div class="bar"><b></b><b></b><b></b><span>'+p.vid+'</span></div><div class="screen">'+mock(p.viz)+'</div><video muted loop playsinline preload="none"></video></div>'+
+ var primaryLink=p.links&&p.links.length?p.links[0][1]:'';
+ var shot=p.img?'<img class="shot" src="'+p.img+'" alt="'+p.title+' preview" loading="lazy" onerror="this.remove()">':'';
+ var mediaInner='<div class="bar"><b></b><b></b><b></b><span>'+p.vid+'</span></div><div class="screen">'+mock(p.viz)+'</div>'+shot+'<video muted loop playsinline preload="none"></video>';
+ var mediaBox=primaryLink?'<a class="media" href="'+primaryLink+'" target="_blank" rel="noopener" aria-label="Open '+p.title+'" data-v="assets/videos/'+p.vid+'.mp4">'+mediaInner+'</a>':'<div class="media" data-v="assets/videos/'+p.vid+'.mp4">'+mediaInner+'</div>';
+ a.innerHTML=mediaBox+
  '<div class="info"><p class="mono">Project 0'+(i+1)+'</p><h4>'+p.title+'</h4><p class="d">'+p.desc+'</p>'+tags(p.tags)+
  (p.links.length?'<div class="links">'+p.links.map(function(l){return '<a href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+' ↗</a>'}).join('')+'</div>':'')+'</div>';
  P.appendChild(a);

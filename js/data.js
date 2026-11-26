@@ -1,11 +1,11 @@
 var G='https://github.com/Munificient/', PG='https://munificient.github.io/';
 var DATA={
 projects:[
-{viz:'terminal',vid:'terminalx',title:'TerminalX — Real-Time Trading Terminal',
+{viz:'terminal',vid:'terminalx',img:'assets/images/terminalx.png',title:'TerminalX — Real-Time Trading Terminal',
  desc:'Engineered a high-frequency trading terminal processing 4 live asset streams at 1-second intervals with zero UI lag. Integrated off-main-thread Web Workers (marketWorker.js) for background data generation and depth chart rendering, with TradingView Lightweight Charts v5.',
  tags:['React 19','Vite','Tailwind CSS 3','Zustand','Web Workers','Lightweight Charts','lucide-react'],
  links:[['Live Demo','https://terminalx-iota.vercel.app'],['GitHub Repo',G+'terminalx']]},
-{viz:'dash',vid:'dashboard',title:'Data-Heavy Admin Dashboard',
+{viz:'dash',vid:'dashboard',img:'assets/images/dashboard.png',title:'Data-Heavy Admin Dashboard',
  desc:'Architected a responsive operational dashboard featuring 5+ KPI analytics views, persistent dark mode, and 100% client-side filtering for order management.',
  tags:['React 18','Vite','Tailwind CSS','Recharts'],
  links:[['Live Demo','https://data-heavy-admin-dashboard.vercel.app'],['GitHub Repo',G+'data-heavy-admin-dashboard']]},
@@ -19,7 +19,7 @@ projects:[
  desc:'Built a multi-tiered service layout simulating B2B software evaluation. Adapted layouts dynamically across 3 distinct breakpoints, switching from a two-column desktop view to a unified mobile view under 646px.',
  tags:['HTML5','Custom CSS','Flexbox','Media Queries'],
  links:[['Live Demo',PG+'8.4-Web-Design-Agency-Project/'],['GitHub Repo',G+'8.4-Web-Design-Agency-Project']]},
-{viz:'page',vid:'tindog',title:'TinDog — Dating App Landing Page',
+{viz:'page',vid:'tindog',img:'assets/images/tindog.jpg',title:'TinDog — Dating App Landing Page',
  desc:'Audited a legacy UI to identify feature gaps, prototyping 10+ interactive components. Rebuilt framework-free with hand-written CSS (Grid & Flexbox), gradient animations and vanilla JavaScript to ensure 100% cross-device compatibility.',
  tags:['HTML5','Bootstrap 5','Custom CSS','Vanilla JS'],
  links:[['Live Demo','https://tindog-landing-page-sigma.vercel.app'],['GitHub Repo',G+'tindog-landing-page']]},
